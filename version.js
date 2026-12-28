@@ -2,6 +2,6 @@
 nanyeVersion({
   code: 14,
   ver: "3.0",
-  url: "https://aka.doubaocdn.com/s/WoJYQPGaYG",
-  note: "更新内容：新增安全校验与设备绑定。此版本起旧版将无法继续使用，请更新。"
+  url: "https://aka.doubaocdn.com/s/PiEtUF8PRX",
+  note: "更新：源码加密、一机一码自动绑定、篡改自毁。旧版请务必更新。"
 });
